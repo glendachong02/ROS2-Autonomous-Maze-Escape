@@ -1,0 +1,18 @@
+peek_maze_navigator:
+  ros__parameters:
+    # approach → stop ~0.25 m from front, then turn
+    approach_standoff_m: 0.25
+    approach_timeout_s: 5.0
+    approach_v_scale: 0.85
+
+    # center + smoothing already tuned to reduce jitter
+    center_on_entry: true
+    hold_k: 0.9
+    lat_k: 0.7
+    front_slow: 0.70
+    front_stop: 0.45
+
+    # choose longest wall after passing the doorway
+    single_exit_follow_policy: longest
+    wall_follow_dynamic: true
+
